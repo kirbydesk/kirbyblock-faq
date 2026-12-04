@@ -76,7 +76,7 @@ if ($items->count() > 0):
 	$jsonLd = [];
 
 	foreach ($items->values() as $index => $item):
-		$question = esc($item->question()->value());
+		$question = esc((string) $item->question()->value());
 		$answer   = $answerHtml($item);
 		$open     = $behavior === 'open' || ($firstOpen && $index === 0);
 
